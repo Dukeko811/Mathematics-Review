@@ -1,0 +1,20 @@
+[
+ {
+  "id": "SE000001",
+  "name": "Nguyễn Văn A",
+  "class": "MAS291.1",
+  "hash": "05401aa3f5246c8c24d6292c55bef0ff382dcbca819654cd89eae57e16e869b9"
+ },
+ {
+  "id": "SE000002",
+  "name": "Trần Thị B",
+  "class": "MAS291.1",
+  "hash": "cb248e975ebaacac0ba377bb22398b469f7267c0ea9936803474508dcdb0809a"
+ },
+ {
+  "id": "DEMO",
+  "name": "Tài khoản dùng thử",
+  "class": "DEMO",
+  "hash": "6d7d14af5110c034ec2358a8e019060460ca6ea6ae4c0eeacdeb46a7730ce591"
+ }
+]

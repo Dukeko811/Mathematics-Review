@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ôn luyện Toán</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<link rel="stylesheet" href="assets/style.css">
+<!--INLINE-STYLE-->
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="logo">∑</div>
+    <div><div class="brand-title" id="siteTitle">Ôn luyện Toán</div><div class="brand-sub" id="siteSub"></div></div>
+  </div>
+  <div class="user" id="userBox" hidden>
+    <span id="userName"></span>
+    <button class="btn ghost sm" id="btnLogout">Đăng xuất</button>
+  </div>
+</header>
+
+<main id="app">
+  <!-- ĐĂNG NHẬP -->
+  <section id="view-login" class="view">
+    <div class="login-card card">
+      <h1>Đăng nhập</h1>
+      <p class="muted" id="loginHint">Dùng MSSV và mật khẩu giảng viên cung cấp.</p>
+      <form id="loginForm" autocomplete="on">
+        <label>MSSV<input id="inId" required placeholder="VD: CE180123" autocomplete="username"></label>
+        <label id="lblPass">Mật khẩu<input id="inPass" type="password" autocomplete="current-password"></label>
+        <label id="lblName" hidden>Họ và tên<input id="inName" placeholder="Nguyễn Văn A"></label>
+        <button class="btn primary block" type="submit">Vào ôn luyện</button>
+        <p class="error" id="loginErr"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- CHỌN ĐỀ -->
+  <section id="view-setup" class="view" hidden>
+    <div class="grid-setup">
+      <div class="card">
+        <h2>Tạo bài luyện tập</h2>
+        <div class="field">
+          <div class="field-label">Môn học</div>
+          <select id="selCourse"></select>
+        </div>
+        <div class="field">
+          <div class="field-label">1. Chọn chương <button class="link" id="btnAllCh">Chọn tất cả</button></div>
+          <div id="chapterList" class="chapter-list"></div>
+        </div>
+        <div class="field">
+          <div class="field-label">2. Chọn mức độ</div>
+          <div class="levels" id="levelBox">
+            <label class="lv lv-biet"><input type="radio" name="lv" value="biet"><span><b>Biết</b><small>Nhớ định nghĩa, công thức</small></span></label>
+            <label class="lv lv-hieu"><input type="radio" name="lv" value="hieu"><span><b>Hiểu</b><small>Giải thích, áp dụng trực tiếp</small></span></label>
+            <label class="lv lv-vandung"><input type="radio" name="lv" value="vandung"><span><b>Vận dụng</b><small>Bài nhiều bước, tình huống</small></span></label>
+            <label class="lv lv-mix"><input type="radio" name="lv" value="mix" checked><span><b>Tổng hợp</b><small>Trộn 3 mức độ</small></span></label>
+          </div>
+        </div>
+        <div class="field row">
+          <div>
+            <div class="field-label">3. Số câu</div>
+            <div class="count-row">
+              <input type="range" id="rngCount" min="1" max="10" value="10">
+              <input type="number" id="numCount" min="1" value="10">
+              <span class="muted" id="availInfo"></span>
+            </div>
+          </div>
+        </div>
+        <label class="check"><input type="checkbox" id="chkTimer"> Bấm giờ — <span id="timeInfo"></span></label>
+        <button class="btn primary block lg" id="btnStart">Bắt đầu làm bài →</button>
+        <p class="error" id="setupErr"></p>
+      </div>
+      <div class="card">
+        <h2>Lịch sử làm bài</h2>
+        <div id="historyBox" class="history"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LÀM BÀI -->
+  <section id="view-quiz" class="view" hidden>
+    <div class="quiz-head card">
+      <div><b id="quizTitle"></b><div class="muted" id="quizMeta"></div></div>
+      <div class="timer" id="timer" hidden>00:00</div>
+      <button class="btn primary" id="btnSubmit">Nộp bài</button>
+    </div>
+    <div class="quiz-body">
+      <div class="card qcard">
+        <div class="qtop"><span id="qNum"></span><span class="tag" id="qTag"></span>
+          <button class="btn ghost sm" id="btnFlag">⚑ Đánh dấu</button></div>
+        <div class="qtext" id="qText"></div>
+        <div class="options" id="qOpts"></div>
+        <div class="qnav-btns">
+          <button class="btn ghost" id="btnPrev">← Câu trước</button>
+          <button class="btn" id="btnNext">Câu sau →</button>
+        </div>
+      </div>
+      <aside class="card palette">
+        <div class="field-label">Bảng câu hỏi</div>
+        <div id="pal" class="pal"></div>
+        <div class="legend"><span class="dot done"></span>Đã làm <span class="dot flag"></span>Đánh dấu <span class="dot"></span>Chưa làm</div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- KẾT QUẢ -->
+  <section id="view-result" class="view" hidden>
+    <div class="result-top card">
+      <div class="score-ring" id="scoreRing"><div><span id="scoreVal">0</span><small>/10</small></div></div>
+      <div class="result-sum">
+        <h2 id="resTitle"></h2>
+        <div id="resLine" class="muted"></div>
+        <div class="bars" id="levelBars"></div>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Nhận xét bài làm</h2>
+      <div id="feedback" class="feedback"></div>
+    </div>
+    <div class="card">
+      <div class="review-head">
+        <h2>Đáp án</h2>
+        <div class="filters">
+          <button class="chip on" data-f="all">Tất cả</button>
+          <button class="chip" data-f="wrong">Sai / bỏ trống</button>
+          <button class="chip" data-f="right">Đúng</button>
+        </div>
+      </div>
+      <div id="review"></div>
+    </div>
+    <div class="actions">
+      <button class="btn" id="btnRetryWrong">Làm lại các câu sai</button>
+      <button class="btn" id="btnSame">Làm đề mới cùng cấu hình</button>
+      <button class="btn primary" id="btnHome">Về trang chọn đề</button>
+    </div>
+  </section>
+</main>
+
+<div class="modal" id="modal" hidden><div class="modal-box card"><p id="modalText"></p>
+  <div class="actions"><button class="btn ghost" id="modalNo">Làm tiếp</button><button class="btn primary" id="modalYes">Nộp bài</button></div></div></div>
+
+<footer class="foot muted">Trang ôn luyện — kết quả chỉ mang tính tham khảo, không thay cho bài kiểm tra chính thức.</footer>
+
+<script src="config.js"></script>
+<!--INLINE-DATA-->
+<script src="assets/app.js"></script>
+</body>
+</html>

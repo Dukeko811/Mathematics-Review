@@ -1,0 +1,433 @@
+{
+ "course": "MAS291",
+ "title": "Statistics & Probability",
+ "chapters": [
+  {
+   "id": "2.5",
+   "title": "Quy tắc nhân & Xác suất toàn phần",
+   "vi": "Quy tắc nhân & Xác suất toàn phần"
+  }
+ ],
+ "questions": [
+  {
+   "id": "302001",
+   "question": "Let A and B be events with P(A) = 0.4 and P(B │ A) = 0.25. Find P(A ∩ B).",
+   "options": [
+    "0.65",
+    "0.15",
+    "0.625",
+    "0.10"
+   ],
+   "answer": "d",
+   "chapter": "2.5",
+   "level": "biet",
+   "mix": true
+  },
+  {
+   "id": "302002",
+   "question": "A semiconductor chip passes a first quality test with probability 0.90. Given that it passes the first test, it passes a second test with probability 0.95. What is the probability that a randomly selected chip passes both tests?",
+   "options": [
+    "0.855",
+    "0.045",
+    "0.925",
+    "0.950"
+   ],
+   "answer": "a",
+   "chapter": "2.5",
+   "level": "biet",
+   "mix": true
+  },
+  {
+   "id": "302003",
+   "question": "A box contains 10 parts, of which 3 are defective. Two parts are selected at random, one after the other, without replacement. What is the probability that both selected parts are defective? (Round to 4 decimal places.)",
+   "options": [
+    "0.0900",
+    "0.0600",
+    "0.0667",
+    "0.0333"
+   ],
+   "answer": "c",
+   "chapter": "2.5",
+   "level": "biet",
+   "mix": true
+  },
+  {
+   "id": "302004",
+   "question": "Let A and B be events with P(A) = 0.6, P(B │ A) = 0.2 and P(B │ A′) = 0.3, where A′ is the complement of A. Find P(B).",
+   "options": [
+    "0.25",
+    "0.24",
+    "0.50",
+    "0.12"
+   ],
+   "answer": "b",
+   "chapter": "2.5",
+   "level": "biet",
+   "mix": true
+  },
+  {
+   "id": "302005",
+   "question": "The probability that a product is exposed to high contamination during manufacturing is 0.20. The probability that the product fails is 0.10 if it is exposed to high contamination and 0.005 if it is not. What is the probability that a randomly selected product fails?",
+   "options": [
+    "0.0525",
+    "0.105",
+    "0.024",
+    "0.020"
+   ],
+   "answer": "c",
+   "chapter": "2.5",
+   "level": "hieu",
+   "mix": true
+  },
+  {
+   "id": "302006",
+   "question": "Let A and B be events with P(A) = 0.6 and P(B │ A) = 0.3. Find P(A ∩ B′), where B′ is the complement of B.",
+   "options": [
+    "0.18",
+    "0.28",
+    "0.42",
+    "0.12"
+   ],
+   "answer": "c",
+   "chapter": "2.5",
+   "level": "hieu",
+   "mix": true
+  },
+  {
+   "id": "302007",
+   "question": "Two cards are drawn at random, one after the other, without replacement from a standard deck of 52 cards. What is the probability that both cards are aces?",
+   "options": [
+    "1/169",
+    "3/676",
+    "1/221",
+    "4/663"
+   ],
+   "answer": "c",
+   "chapter": "2.5",
+   "level": "biet",
+   "mix": true
+  },
+  {
+   "id": "302008",
+   "question": "Machine 1 produces 70% of the items in a factory and Machine 2 produces the remaining 30%. The defect rates are 2% for Machine 1 and 5% for Machine 2. What is the probability that a randomly selected item is defective?",
+   "options": [
+    "0.035",
+    "0.070",
+    "0.029",
+    "0.041"
+   ],
+   "answer": "c",
+   "chapter": "2.5",
+   "level": "biet",
+   "mix": true
+  },
+  {
+   "id": "302009",
+   "question": "In a class, 70% of the students study regularly. A student who studies regularly passes the exam with probability 0.9, and a student who does not study regularly passes with probability 0.4. What is the probability that a randomly selected student does not study regularly and passes the exam?",
+   "options": [
+    "0.12",
+    "0.28",
+    "0.75",
+    "0.40"
+   ],
+   "answer": "a",
+   "chapter": "2.5",
+   "level": "hieu",
+   "mix": true
+  },
+  {
+   "id": "302010",
+   "question": "A company buys a component from three suppliers A, B and C, which provide 50%, 30% and 20% of the components, respectively. The defect rates are 1% for A, 2% for B and 3% for C. What is the probability that a randomly selected component is defective?",
+   "options": [
+    "0.020",
+    "0.060",
+    "0.011",
+    "0.017"
+   ],
+   "answer": "d",
+   "chapter": "2.5",
+   "level": "hieu",
+   "mix": true
+  },
+  {
+   "id": "302011",
+   "question": "The probability of rain on a given day is 0.3. A commuter is late with probability 0.4 on a rainy day and with probability 0.1 on a day without rain. What is the probability that the commuter is on time on a randomly selected day?",
+   "options": [
+    "0.19",
+    "0.75",
+    "0.88",
+    "0.81"
+   ],
+   "answer": "d",
+   "chapter": "2.5",
+   "level": "hieu",
+   "mix": true
+  },
+  {
+   "id": "302012",
+   "question": "A lot contains 20 items, of which 4 are defective. Three items are selected at random without replacement. What is the probability that none of the selected items is defective? (Round to 4 decimal places.)",
+   "options": [
+    "0.4912",
+    "0.5120",
+    "0.0035",
+    "0.5088"
+   ],
+   "answer": "a",
+   "chapter": "2.5",
+   "level": "hieu",
+   "mix": true
+  },
+  {
+   "id": "302013",
+   "question": "A lot contains 15 items, of which 5 are defective. Two items are selected at random without replacement. What is the probability that exactly one of the selected items is defective? (Round to 4 decimal places.)",
+   "options": [
+    "0.4762",
+    "0.2381",
+    "0.4444",
+    "0.0952"
+   ],
+   "answer": "a",
+   "chapter": "2.5",
+   "level": "hieu",
+   "mix": true
+  },
+  {
+   "id": "302014",
+   "question": "Let A, B and C be events with P(A) = 0.8, P(B │ A) = 0.7 and P(C │ A ∩ B) = 0.6. Find P(A ∩ B ∩ C).",
+   "options": [
+    "0.420",
+    "0.336",
+    "0.560",
+    "0.224"
+   ],
+   "answer": "b",
+   "chapter": "2.5",
+   "level": "biet",
+   "mix": true
+  },
+  {
+   "id": "302015",
+   "question": "Let A and B be events with P(A) = 0.4, P(B │ A) = 0.5 and P(B) = 0.35. Find P(B │ A′), where A′ is the complement of A.",
+   "options": [
+    "0.15",
+    "0.25",
+    "0.375",
+    "0.5833"
+   ],
+   "answer": "b",
+   "chapter": "2.5",
+   "level": "vandung",
+   "mix": true
+  },
+  {
+   "id": "302016",
+   "question": "Let A and B be events with P(B │ A) = 0.5, P(B │ A′) = 0.2 and P(B) = 0.26, where A′ is the complement of A. Find P(A).",
+   "options": [
+    "0.52",
+    "0.06",
+    "0.80",
+    "0.20"
+   ],
+   "answer": "d",
+   "chapter": "2.5",
+   "level": "vandung",
+   "mix": true
+  },
+  {
+   "id": "302017",
+   "question": "A binary communication channel sends the bit 0 with probability 0.6 and the bit 1 with probability 0.4. A transmitted 0 is received incorrectly (as 1) with probability 0.05, and a transmitted 1 is received incorrectly (as 0) with probability 0.10. What is the probability that a 1 is received?",
+   "options": [
+    "0.39",
+    "0.40",
+    "0.07",
+    "0.61"
+   ],
+   "answer": "a",
+   "chapter": "2.5",
+   "level": "hieu",
+   "mix": true
+  },
+  {
+   "id": "302018",
+   "question": "Urn I contains 3 red and 5 white balls; Urn II contains 4 red and 2 white balls. One ball is drawn at random from Urn I and placed into Urn II. Then one ball is drawn at random from Urn II. What is the probability that this ball is red? (Round to 4 decimal places.)",
+   "options": [
+    "0.6667",
+    "0.6607",
+    "0.5208",
+    "0.6250"
+   ],
+   "answer": "d",
+   "chapter": "2.5",
+   "level": "vandung",
+   "mix": true
+  },
+  {
+   "id": "302019",
+   "question": "An insurance company classifies drivers as high, medium or low risk; these groups make up 20%, 30% and 50% of its drivers. The probability of having an accident within a year is 0.30, 0.15 and 0.05 for the three groups, respectively. What is the probability that a randomly selected driver has an accident within a year?",
+   "options": [
+    "0.167",
+    "0.130",
+    "0.500",
+    "0.105"
+   ],
+   "answer": "b",
+   "chapter": "2.5",
+   "level": "hieu",
+   "mix": true
+  },
+  {
+   "id": "302020",
+   "question": "A system works only if both of its components work. Component 1 works with probability 0.95, and given that component 1 works, component 2 works with probability 0.90. What is the probability that at least one component fails?",
+   "options": [
+    "0.855",
+    "0.005",
+    "0.150",
+    "0.145"
+   ],
+   "answer": "d",
+   "chapter": "2.5",
+   "level": "hieu",
+   "mix": true
+  },
+  {
+   "id": "302021",
+   "question": "Let A and B be events with P(A) = 0.25, P(B′ │ A) = 0.6 and P(B′ │ A′) = 0.2, where A′ and B′ are the complements of A and B. Find P(B).",
+   "options": [
+    "0.70",
+    "0.30",
+    "0.60",
+    "0.75"
+   ],
+   "answer": "a",
+   "chapter": "2.5",
+   "level": "vandung",
+   "mix": true
+  },
+  {
+   "id": "302022",
+   "question": "A lot contains 12 items, of which 3 are defective. Items are selected at random one at a time without replacement. What is the probability that the first defective item is found on the third selection? (Round to 4 decimal places.)",
+   "options": [
+    "0.1636",
+    "0.1406",
+    "0.1364",
+    "0.5455"
+   ],
+   "answer": "a",
+   "chapter": "2.5",
+   "level": "vandung",
+   "mix": true
+  },
+  {
+   "id": "302023",
+   "question": "A screening test for a disease is used in a population where 1% of people have the disease. The test is positive with probability 0.95 for a person who has the disease and with probability 0.04 for a person who does not. What is the probability that a randomly selected person tests positive?",
+   "options": [
+    "0.0095",
+    "0.0491",
+    "0.4950",
+    "0.0396"
+   ],
+   "answer": "b",
+   "chapter": "2.5",
+   "level": "hieu",
+   "mix": true
+  },
+  {
+   "id": "302024",
+   "question": "Let A and B be events with P(A) = 0.3, P(A ∩ B) = 0.12 and P(A′ ∩ B) = 0.18, where A′ is the complement of A. Find P(B │ A′). (Round to 4 decimal places.)",
+   "options": [
+    "0.6000",
+    "0.3000",
+    "0.2571",
+    "0.4000"
+   ],
+   "answer": "c",
+   "chapter": "2.5",
+   "level": "hieu",
+   "mix": true
+  },
+  {
+   "id": "302025",
+   "question": "A lot contains 10 items, of which 3 are defective. Three items are selected at random without replacement. What is the probability that exactly two of the selected items are defective?",
+   "options": [
+    "0.058",
+    "0.189",
+    "0.175",
+    "0.008"
+   ],
+   "answer": "c",
+   "chapter": "2.5",
+   "level": "hieu",
+   "mix": true
+  },
+  {
+   "id": "302026",
+   "question": "Suppliers 1, 2 and 3 provide 40%, 35% and 25% of a company's parts. The defect rates of Suppliers 1 and 2 are 2% and 3%, respectively, and the overall defect rate of all parts is 2.8%. What is the defect rate of Supplier 3?",
+   "options": [
+    "0.034",
+    "0.038",
+    "0.0095",
+    "0.028"
+   ],
+   "answer": "b",
+   "chapter": "2.5",
+   "level": "vandung",
+   "mix": true
+  },
+  {
+   "id": "302027",
+   "question": "An urn contains 2 red and 3 black balls. Players A and B alternately draw one ball at a time without replacement, with A drawing first. The first player to draw a red ball wins. What is the probability that A wins?",
+   "options": [
+    "0.4",
+    "0.6",
+    "0.5",
+    "0.7"
+   ],
+   "answer": "b",
+   "chapter": "2.5",
+   "level": "vandung",
+   "mix": true
+  },
+  {
+   "id": "302028",
+   "question": "A machine is well adjusted with probability 0.9. When it is well adjusted, each item it produces is good with probability 0.95; when it is poorly adjusted, each item is good with probability 0.6. Given the machine's adjustment state, items are good or not independently of each other. Two items are produced under the same adjustment state. What is the probability that both items are good? (Round to 4 decimal places.)",
+   "options": [
+    "0.8372",
+    "0.9150",
+    "0.8123",
+    "0.8483"
+   ],
+   "answer": "d",
+   "chapter": "2.5",
+   "level": "vandung",
+   "mix": true
+  },
+  {
+   "id": "302029",
+   "question": "A data packet is sent along route 1, 2 or 3 with probabilities 0.5, 0.3 and 0.2. Each route has two links in series, and the packet arrives only if both links work. On route 1, the first link works with probability 0.90 and, given that, the second works with probability 0.95. On route 2 these probabilities are 0.80 and 0.90; on route 3 they are 0.95 and 0.99. What is the probability that the packet arrives? (Round to 4 decimal places.)",
+   "options": [
+    "0.8316",
+    "0.8385",
+    "0.8800",
+    "0.1684"
+   ],
+   "answer": "a",
+   "chapter": "2.5",
+   "level": "vandung",
+   "mix": true
+  },
+  {
+   "id": "302030",
+   "question": "A shipment comes from Supplier 1 with probability 0.6 or from Supplier 2 with probability 0.4. A Supplier 1 shipment of 10 items contains 1 defective item; a Supplier 2 shipment of 10 items contains 3 defective items. Two items are selected at random without replacement from a shipment. What is the probability that both items are good? (Round to 4 decimal places.)",
+   "options": [
+    "0.6820",
+    "0.6667",
+    "0.6333",
+    "0.6560"
+   ],
+   "answer": "b",
+   "chapter": "2.5",
+   "level": "vandung",
+   "mix": true
+  }
+ ]
+}
